@@ -1,0 +1,7 @@
+jax
+equinox
+diffrax
+numpy
+scipy
+matplotlib
+mosek
